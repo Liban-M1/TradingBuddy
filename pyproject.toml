@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tradingbuddy"
+version = "0.1.0"
+description = "Read-only, human-in-the-loop trading safety assistant"
+requires-python = ">=3.11"
+dependencies = [
+  "PyYAML>=6.0,<7",
+  "python-dotenv>=1.0,<2",
+  "pandas>=2.2,<3",
+  "numpy>=2.1,<3",
+  "yfinance>=0.2.54,<1",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.3,<9"]
+
+[project.scripts]
+tradingbuddy = "trading_buddy.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

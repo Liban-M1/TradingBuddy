@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+broker_state.json
+active_setups.json
+monitor_alerts.json
+
+*.egg-info/
