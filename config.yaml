@@ -1,0 +1,41 @@
+account:
+  base_currency: USD
+  equity: 10000
+  update_equity_from_broker: false
+
+risk:
+  max_risk_per_trade_pct: 0.5
+  max_total_open_risk_pct: 2.0
+  max_daily_loss_pct: 2.0
+  max_weekly_loss_pct: 5.0
+  max_portfolio_exposure_pct: 100
+  min_reward_risk: 1.5
+  max_spread_pct: 0.2
+  max_trades_per_day: 5
+  max_consecutive_losses: 3
+
+confluence:
+  min_score: 3
+  required_factors: [trend, structure, location, execution]
+
+market:
+  context_timeframe: 1h
+  execution_timeframe: 5m
+  history_period: 6mo
+  rsi_period: 14
+  ema_fast: 20
+  ema_slow: 50
+  atr_period: 14
+  max_data_age_seconds: 900
+
+obsidian:
+  vault_path: ${OBSIDIAN_VAULT}
+  root_folder: TradingBuddy
+
+broker:
+  provider: manual
+  state_path: broker_state.json
+  polling_seconds: 30
+
+monitor:
+  state_path: active_setups.json
